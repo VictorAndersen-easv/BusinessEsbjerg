@@ -7,8 +7,8 @@ namespace api;
 public class UserController(UserService service) : ControllerBase
 {
     [HttpGet(nameof(GetUsers))]
-    public List<User> GetUsers(int page, int resultsPerPage)
+    public List<User> GetUsers()
     {
-        return service.GetUsers(page, resultsPerPage);
+        return service.GetUsers();
     }
 }

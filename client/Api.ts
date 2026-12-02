@@ -15,6 +15,8 @@ export interface User {
   userName?: string;
   userEmail?: string;
   userPassword?: string;
+  account5ID?: string;
+  account6ID?: string;
 }
 
 export type QueryParamsType = Record<string | number, any>;

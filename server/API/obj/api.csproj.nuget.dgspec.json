@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\API\\api.csproj": {}
+    "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\api\\api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\API\\api.csproj": {
+    "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\api\\api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\API\\api.csproj",
+        "projectUniqueName": "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\api\\api.csproj",
         "projectName": "api",
-        "projectPath": "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\API\\api.csproj",
+        "projectPath": "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\api\\api.csproj",
         "packagesPath": "C:\\Users\\Victor\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\API\\obj\\",
+        "outputPath": "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Victor\\AppData\\Roaming\\NuGet\\NuGet.Config"
