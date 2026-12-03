@@ -82,3 +82,5 @@ C:\Users\Victor\src\BusinessEsbjerg\server\api\bin\Debug\net10.0\NSwag.Core.Yaml
 C:\Users\Victor\src\BusinessEsbjerg\server\api\bin\Debug\net10.0\NSwag.Generation.dll
 C:\Users\Victor\src\BusinessEsbjerg\server\api\bin\Debug\net10.0\NSwag.Generation.AspNetCore.dll
 C:\Users\Victor\src\BusinessEsbjerg\server\api\bin\Debug\net10.0\YamlDotNet.dll
+C:\Users\Victor\src\BusinessEsbjerg\server\api\bin\Debug\net10.0\Facet.Attributes.dll
+C:\Users\Victor\src\BusinessEsbjerg\server\api\bin\Debug\net10.0\Facet.Extensions.dll

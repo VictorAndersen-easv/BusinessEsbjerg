@@ -1,9 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "2ejZ/LmI760=",
+  "dgSpecHash": "TZ+/6ZvFArI=",
   "success": true,
   "projectFilePath": "C:\\Users\\Victor\\src\\BusinessEsbjerg\\server\\Service\\Service.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\Victor\\.nuget\\packages\\facet\\6.7.0\\facet.6.7.0.nupkg.sha512",
+    "C:\\Users\\Victor\\.nuget\\packages\\facet.attributes\\6.7.0\\facet.attributes.6.7.0.nupkg.sha512",
+    "C:\\Users\\Victor\\.nuget\\packages\\facet.extensions\\6.7.0\\facet.extensions.6.7.0.nupkg.sha512",
     "C:\\Users\\Victor\\.nuget\\packages\\linq2db\\6.6.0\\linq2db.6.6.0.nupkg.sha512",
     "C:\\Users\\Victor\\.nuget\\packages\\linq2db.analyzers\\6.6.0\\linq2db.analyzers.6.6.0.nupkg.sha512",
     "C:\\Users\\Victor\\.nuget\\packages\\namotion.reflection\\3.5.1\\namotion.reflection.3.5.1.nupkg.sha512",

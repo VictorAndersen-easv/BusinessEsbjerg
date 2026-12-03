@@ -16,7 +16,13 @@ export interface User {
   userEmail?: string;
   userPassword?: string;
   account5ID?: string;
-  account6ID?: string;
+  account5Week?: Account5Week;
+}
+
+export interface Account5Week {
+  accountID?: string;
+  sumTotalDays?: string;
+  accountUser?: string;
 }
 
 export type QueryParamsType = Record<string | number, any>;

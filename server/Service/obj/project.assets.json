@@ -2,6 +2,45 @@
   "version": 4,
   "targets": {
     "net10.0": {
+      "Facet/6.7.0": {
+        "type": "package",
+        "dependencies": {
+          "Facet.Attributes": "6.7.0"
+        },
+        "build": {
+          "buildTransitive/Facet.props": {},
+          "buildTransitive/Facet.targets": {}
+        }
+      },
+      "Facet.Attributes/6.7.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Facet.Attributes.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Facet.Attributes.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Facet.Extensions/6.7.0": {
+        "type": "package",
+        "dependencies": {
+          "Facet": "6.7.0"
+        },
+        "compile": {
+          "lib/net10.0/Facet.Extensions.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Facet.Extensions.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "linq2db/6.6.0": {
         "type": "package",
         "dependencies": {
@@ -401,6 +440,64 @@
     }
   },
   "libraries": {
+    "Facet/6.7.0": {
+      "sha512": "dvvFRPNKEJMvqaSDqM/yE3TQSH8BrNexXCpOcn5z8iZ1QEcFPO/w7sb5qiZZlW7uadpydV1MEBWid9XvsTiKtA==",
+      "type": "package",
+      "path": "facet/6.7.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "analyzers/dotnet/cs/Facet.Attributes.dll",
+        "analyzers/dotnet/cs/Facet.dll",
+        "build/Facet.props",
+        "build/Facet.targets",
+        "buildTransitive/Facet.props",
+        "buildTransitive/Facet.targets",
+        "facet.6.7.0.nupkg.sha512",
+        "facet.nuspec"
+      ]
+    },
+    "Facet.Attributes/6.7.0": {
+      "sha512": "L+yrLYXEsRVBTD9ycrSWZpUZ/DsMLTV6uoTNDgUEK/aK7nyF3Qg9S5kded6fo96u5Wtvzd3N6Ko08DaH8mjf4w==",
+      "type": "package",
+      "path": "facet.attributes/6.7.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "facet.attributes.6.7.0.nupkg.sha512",
+        "facet.attributes.nuspec",
+        "lib/net10.0/Facet.Attributes.dll",
+        "lib/net10.0/Facet.Attributes.xml",
+        "lib/net6.0/Facet.Attributes.dll",
+        "lib/net6.0/Facet.Attributes.xml",
+        "lib/net8.0/Facet.Attributes.dll",
+        "lib/net8.0/Facet.Attributes.xml",
+        "lib/net9.0/Facet.Attributes.dll",
+        "lib/net9.0/Facet.Attributes.xml",
+        "lib/netstandard2.0/Facet.Attributes.dll",
+        "lib/netstandard2.0/Facet.Attributes.xml"
+      ]
+    },
+    "Facet.Extensions/6.7.0": {
+      "sha512": "c5UGwVtKAUQX09lXE5/jFPdISICB0LK5eyvLX5lwAfRpMvQIpMC2R58IFZfOmIGJmBPN8tPQVeEUe+a2fAqRiw==",
+      "type": "package",
+      "path": "facet.extensions/6.7.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "facet.extensions.6.7.0.nupkg.sha512",
+        "facet.extensions.nuspec",
+        "lib/net10.0/Facet.Extensions.dll",
+        "lib/net10.0/Facet.Extensions.xml",
+        "lib/net8.0/Facet.Extensions.dll",
+        "lib/net8.0/Facet.Extensions.xml",
+        "lib/net9.0/Facet.Extensions.dll",
+        "lib/net9.0/Facet.Extensions.xml"
+      ]
+    },
     "linq2db/6.6.0": {
       "sha512": "sn8qoy0zjMfbvpDebvhtCpMn190PhYj0WBkhTqtqZT0sDadhohaM3/o4TAC3tRwXgbOi5+iK6PpYopffNfapjg==",
       "type": "package",
@@ -764,6 +861,8 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "Facet >= 6.7.0",
+      "Facet.Extensions >= 6.7.0",
       "Infrastructure >= 1.0.0",
       "NSwag.AspNetCore >= 14.8.0",
       "SQLite >= 3.54.1",
@@ -819,6 +918,14 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
+          "Facet": {
+            "target": "Package",
+            "version": "[6.7.0, )"
+          },
+          "Facet.Extensions": {
+            "target": "Package",
+            "version": "[6.7.0, )"
+          },
           "NSwag.AspNetCore": {
             "target": "Package",
             "version": "[14.8.0, )"

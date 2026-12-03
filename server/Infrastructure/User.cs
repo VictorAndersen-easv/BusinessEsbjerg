@@ -9,12 +9,10 @@ public class User
     public string UserEmail { get; set; }
     public string UserPassword { get; set; }
     
+    public string Account5ID { get; set; }
     
     [Association(ThisKey = nameof(Account5ID), OtherKey = nameof(Account5Week.AccountID))]
-    public string Account5ID { get; set; }
-    [Association(ThisKey = nameof(Account6ID), OtherKey = nameof(Account6Week.AccountID))]
-    public string Account6ID { get; set; }
-    //public Account5Week Account5 { get; set; }
-    //public Account6Week Account6 { get; set; }
+    public Account5Week Account5Week { get; set; }
 
 }
+

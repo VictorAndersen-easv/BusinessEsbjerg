@@ -14,5 +14,6 @@
   </ItemGroup>
   <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <Import Project="$(NuGetPackageRoot)nswag.aspnetcore\14.8.0\build\NSwag.AspNetCore.props" Condition="Exists('$(NuGetPackageRoot)nswag.aspnetcore\14.8.0\build\NSwag.AspNetCore.props')" />
+    <Import Project="$(NuGetPackageRoot)facet\6.7.0\buildTransitive\Facet.props" Condition="Exists('$(NuGetPackageRoot)facet\6.7.0\buildTransitive\Facet.props')" />
   </ImportGroup>
 </Project>

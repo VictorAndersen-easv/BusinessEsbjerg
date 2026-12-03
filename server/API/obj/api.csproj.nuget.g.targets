@@ -4,5 +4,6 @@
     <Import Project="$(NuGetPackageRoot)sqlite\3.54.1\buildTransitive\net9.0\SQLite.targets" Condition="Exists('$(NuGetPackageRoot)sqlite\3.54.1\buildTransitive\net9.0\SQLite.targets')" />
     <Import Project="$(NuGetPackageRoot)nswag.aspnetcore\14.8.0\build\NSwag.AspNetCore.targets" Condition="Exists('$(NuGetPackageRoot)nswag.aspnetcore\14.8.0\build\NSwag.AspNetCore.targets')" />
     <Import Project="$(NuGetPackageRoot)linq2db.analyzers\6.6.0\buildTransitive\linq2db.Analyzers.targets" Condition="Exists('$(NuGetPackageRoot)linq2db.analyzers\6.6.0\buildTransitive\linq2db.Analyzers.targets')" />
+    <Import Project="$(NuGetPackageRoot)facet\6.7.0\buildTransitive\Facet.targets" Condition="Exists('$(NuGetPackageRoot)facet\6.7.0\buildTransitive\Facet.targets')" />
   </ImportGroup>
 </Project>

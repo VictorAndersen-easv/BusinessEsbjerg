@@ -899,6 +899,14 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
+            "Facet": {
+              "target": "Package",
+              "version": "[6.7.0, )"
+            },
+            "Facet.Extensions": {
+              "target": "Package",
+              "version": "[6.7.0, )"
+            },
             "NSwag.AspNetCore": {
               "target": "Package",
               "version": "[14.8.0, )"

@@ -10,4 +10,5 @@ public class MyDatabaseConnection : DataConnection
     }
 
     public ITable<User> Users => this.GetTable<User>();
+    public ITable<Account5Week> Accounts5Week => this.GetTable<Account5Week>();
 }

@@ -27,7 +27,11 @@ var app = builder.Build();
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<MyDatabaseConnection>();
+    db.DropTable<User>();
+    db.DropTable<Account5Week>();
     db.CreateTable<User>(tableOptions:TableOptions.CreateIfNotExists);
+    db.CreateTable<Account5Week>(tableOptions:TableOptions.CreateIfNotExists);
+    
     if (db.Users.Count() == 0)
     {
         db.Insert(new User()
@@ -35,7 +39,21 @@ using (var scope = app.Services.CreateScope())
             UserID = "123321",
             UserEmail = "fuckmail",
             UserName = "fuckname",
-            UserPassword = "fuckword"
+            UserPassword = "fuckword",
+            Account5ID = "1"
+            
+        });
+    }
+    
+    if (db.Accounts5Week.Count() == 0)
+    {
+        db.Insert(new Account5Week()
+        {
+            AccountUser = "123321",
+            AccountID = "1",
+            SumTotalDays = "10"
+            
+            
         });
     }
     

@@ -8,6 +8,8 @@
     ".NETCoreApp,Version=v10.0": {
       "Service/1.0.0": {
         "dependencies": {
+          "Facet": "6.7.0",
+          "Facet.Extensions": "6.7.0",
           "Infrastructure": "1.0.0",
           "NSwag.AspNetCore": "14.8.0",
           "SQLite": "3.54.1",
@@ -15,6 +17,30 @@
         },
         "runtime": {
           "Service.dll": {}
+        }
+      },
+      "Facet/6.7.0": {
+        "dependencies": {
+          "Facet.Attributes": "6.7.0"
+        }
+      },
+      "Facet.Attributes/6.7.0": {
+        "runtime": {
+          "lib/net10.0/Facet.Attributes.dll": {
+            "assemblyVersion": "6.7.0.0",
+            "fileVersion": "6.7.0.0"
+          }
+        }
+      },
+      "Facet.Extensions/6.7.0": {
+        "dependencies": {
+          "Facet": "6.7.0"
+        },
+        "runtime": {
+          "lib/net10.0/Facet.Extensions.dll": {
+            "assemblyVersion": "6.7.0.0",
+            "fileVersion": "6.7.0.0"
+          }
         }
       },
       "linq2db/6.6.0": {
@@ -352,6 +378,27 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "Facet/6.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dvvFRPNKEJMvqaSDqM/yE3TQSH8BrNexXCpOcn5z8iZ1QEcFPO/w7sb5qiZZlW7uadpydV1MEBWid9XvsTiKtA==",
+      "path": "facet/6.7.0",
+      "hashPath": "facet.6.7.0.nupkg.sha512"
+    },
+    "Facet.Attributes/6.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-L+yrLYXEsRVBTD9ycrSWZpUZ/DsMLTV6uoTNDgUEK/aK7nyF3Qg9S5kded6fo96u5Wtvzd3N6Ko08DaH8mjf4w==",
+      "path": "facet.attributes/6.7.0",
+      "hashPath": "facet.attributes.6.7.0.nupkg.sha512"
+    },
+    "Facet.Extensions/6.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-c5UGwVtKAUQX09lXE5/jFPdISICB0LK5eyvLX5lwAfRpMvQIpMC2R58IFZfOmIGJmBPN8tPQVeEUe+a2fAqRiw==",
+      "path": "facet.extensions/6.7.0",
+      "hashPath": "facet.extensions.6.7.0.nupkg.sha512"
     },
     "linq2db/6.6.0": {
       "type": "package",
